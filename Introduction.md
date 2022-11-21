@@ -47,13 +47,13 @@ Samrachana-Araniko is stacked with features needed for analysing beams, frames a
 
 If you want to dive straight into structure analysis without involving in the interface, check out these tutorials. You will learn about the interface features, as you need them. These tutorials are recommended to be followed in the order as mentioned here.
 
-1. [Modeling and Analysing a Beam](./Modeling-And-Analysing-a-Beam.md)
-2. [Modeling and Analysing a Frame](./Modeling-And-Analysing-a-Frame.md)
-3. [Modeling and Analysing a Truss](./Modeling-And-Analysing-a-Truss.md)
-4. [Running Simulations on a Beam](./Running-Simulations-on-a-Beam.md)
-5. [Running Simulations on a Frame](./Running-Simulations-on-a-Frame.md)
-6. [Running Simulations on a Truss](./Running-Simulations-on-a-Truss.md)
-7. [Example Problem 1](./Example-Problem-1.md)
-8. [Example Problem 2](./Example-Problem-2.md)
-9. [Example Problem 3](./Example-Problem-3.md)
-10. [Example Problem 4](./Example-Problem-4.md)
+1. [Modeling and Analysing a Beam](./Modeling-And-Analysing-a-Beam)
+2. [Modeling and Analysing a Frame](./Modeling-And-Analysing-a-Frame)
+3. [Modeling and Analysing a Truss](./Modeling-And-Analysing-a-Truss)
+4. [Running Simulations on a Beam](./Running-Simulations-on-a-Beam)
+5. [Running Simulations on a Frame](./Running-Simulations-on-a-Frame)
+6. [Running Simulations on a Truss](./Running-Simulations-on-a-Truss)
+7. [Example Problem 1](./Example-Problem-1)
+8. [Example Problem 2](./Example-Problem-2)
+9. [Example Problem 3](./Example-Problem-3)
+10. [Example Problem 4](./Example-Problem-4)
