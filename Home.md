@@ -2,9 +2,9 @@
 
 ### What exactly is Samrachana?
 
-Samrachana is a free and open source structural analysis software. It is targeted for engineering students just getting familiar with structural analysis. This includes subjects like **Statics**, **Theory of Structures** and **Finite Element Analysis**. [^1]
+Samrachana is a free and open source structural analysis software. It is targeted for engineering students just getting familiar with structural analysis. This includes subjects like **Statics**, **Theory of Structures** and **Finite Element Analysis**.[^1]
 
-Other softwares like SAP2000 and ETABS have a complex learning curve, and instead of learning the subject matter, students spend a lot of time learning the software itself. Besides, such softwares are paid and are targeted for professionals. Unlike them, **this software is and always will be free and open source**. If you are not satified with the features offered, you can tailor the software to meet your specific needs. [^2]
+Other softwares like SAP2000 and ETABS have a complex learning curve, and instead of learning the subject matter, students spend a lot of time learning the software itself. Besides, such softwares are paid and are targeted for professionals. Unlike them, **this software is and always will be free and open source**. If you are not satified with the features offered, you can tailor the software to meet your specific needs.[^2]
 
 So, now you know what the software is, let's dive into the features it offers.
 
