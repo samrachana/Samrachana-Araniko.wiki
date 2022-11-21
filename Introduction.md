@@ -19,22 +19,22 @@ Samrachana-Araniko is stacked with features needed for analysing beams, frames a
 
 > Please refer this section as a reference, and not tutorial. For beginner friendly tutorials, please refer to [Course Oriented Tutorials](#course-oriented-tutorials).
 
-1. [Interface](Getting-Familiar.md)
+1. [Interface](./Getting-Familiar.md)
    1. Toolbar
    2. Sidebar
    3. Main View
    4. Object Tree
    5. Status bar
-2. [Elements Creation](Creating-Elements.md)
+2. [Elements Creation](./Creating-Elements.md)
    1. Members
    2. Supports
    3. Loads
-3. [Analysis](Running-Analysis.md)
+3. [Analysis](./Running-Analysis.md)
    1. Structure Analysis
    2. Member Analysis
    3. Simulation
    4. Visualization
-4. [Presentation](Graphs-and-Simulations.md)
+4. [Presentation](./Graphs-and-Simulations.md)
    1. Member Forces and Responses
    2. Structure Analysis Report
    3. Animated Graphs and Video
@@ -47,13 +47,13 @@ Samrachana-Araniko is stacked with features needed for analysing beams, frames a
 
 If you want to dive straight into structure analysis without involving in the interface, check out these tutorials. You will learn about the interface features, as you need them. These tutorials are recommended to be followed in the order as mentioned here.
 
-1. [Modeling and Analysing a Beam](Modeling-And-Analysing-a-Beam.md)
-2. [Modeling and Analysing a Frame](Modeling-And-Analysing-a-Frame.md)
-3. [Modeling and Analysing a Truss](Modeling-And-Analysing-a-Truss.md)
-4. [Running Simulations on a Beam](Running-Simulations-on-a-Beam.md)
-5. [Running Simulations on a Frame](Running-Simulations-on-a-Frame.md)
-6. [Running Simulations on a Truss](Running-Simulations-on-a-Truss.md)
-7. [Example Problem 1](Example-Problem-1.md)
-8. [Example Problem 2](Example-Problem-2.md)
-9. [Example Problem 3](Example-Problem-3.md)
-10. [Example Problem 4](Example-Problem-4.md)
+1. [Modeling and Analysing a Beam](./Modeling-And-Analysing-a-Beam.md)
+2. [Modeling and Analysing a Frame](./Modeling-And-Analysing-a-Frame.md)
+3. [Modeling and Analysing a Truss](./Modeling-And-Analysing-a-Truss.md)
+4. [Running Simulations on a Beam](./Running-Simulations-on-a-Beam.md)
+5. [Running Simulations on a Frame](./Running-Simulations-on-a-Frame.md)
+6. [Running Simulations on a Truss](./Running-Simulations-on-a-Truss.md)
+7. [Example Problem 1](./Example-Problem-1.md)
+8. [Example Problem 2](./Example-Problem-2.md)
+9. [Example Problem 3](./Example-Problem-3.md)
+10. [Example Problem 4](./Example-Problem-4.md)
